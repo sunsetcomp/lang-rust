@@ -1,0 +1,9 @@
+[package]
+name = "lang-rust"
+version = "1.0.0"
+edition = "2021"
+description = "Tiny zero-dependency Rust CLI — Sunset Polyglot Showcase"
+license = "MIT"
+repository = "https://github.com/sunsetcomp/lang-rust"
+
+[dependencies]
